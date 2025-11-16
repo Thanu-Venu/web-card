@@ -1,0 +1,67 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #1f1c2c, #928dab);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  overflow: hidden; /* IMPORTANT: stops scrolling */
+}
+
+.card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 30px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  width: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;  
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.profile {
+  width: 100px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+.contact a {
+  display: block;
+  margin: 8px 0;
+  color: #333;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.contact a:hover {
+  color: #0078ff;
+}
+
+button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border: none;
+  background-color: #0078ff;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  order: 2;
+}
+
+button:hover {
+  background-color: #005fcc;
+}
+
+.qr {
+  width: 120px;
+  margin: 20px 0 15px 0;  /* Adds spacing above & below */
+  border-radius: 10px;
+}
